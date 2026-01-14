@@ -39,7 +39,7 @@
     "@uploadthing/eslint-config": "0.2.0",
     "react": "18.2.0",
     "react-test-renderer": "^18.2.0",
-    "tsup": "^8.0.2",
+    "tsup": "^8.3.5",
     "typescript": "^5.4.3"
   },
   "dependencies": {
