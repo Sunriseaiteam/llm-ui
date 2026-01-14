@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@llm-ui/tsconfig": "workspace:*",
-    "tsup": "^8.0.2",
+    "tsup": "^8.3.5",
     "typescript": "^5.4.3",
     "handlebars": "^4.7.8",
     "execa": "^9.1.0",
